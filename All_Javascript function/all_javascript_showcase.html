@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>All-JavaScript Showcase — Single File</title>
+  <style>
+    body{font-family:system-ui,Segoe UI,Roboto,Arial;margin:0;padding:16px;background:#f7f7f8;color:#111}
+    header{display:flex;align-items:center;gap:12px}
+    h1{font-size:18px;margin:0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-top:12px}
+    .card{background:#fff;border-radius:8px;padding:12px;box-shadow:0 2px 8px rgba(0,0,0,0.06)}
+    button{padding:8px 10px;border-radius:6px;border:1px solid #ddd;background:#fafafa;cursor:pointer}
+    pre{white-space:pre-wrap;font-size:12px;background:#111;color:#eee;padding:8px;border-radius:6px;overflow:auto}
+    canvas{width:100%;height:160px;background:#000;border-radius:6px}
+    input[type=text]{width:100%;padding:6px}
+    .log{max-height:160px;overflow:auto;font-size:12px;background:#fafafa;padding:8px;border-radius:6px}
+  </style>
+</head>
+<body>
+<header>
+  <h1>All-JavaScript Showcase — single HTML file demonstrating many JS APIs</h1>
+  <small>Open in Chrome/Firefox on <strong>localhost</strong> for full features (service worker, camera, notifications).</small>
+</header>
+
+<section class="grid">
+  <div class="card">
+    <h3>DOM & Events</h3>
+    <p>Click or press keys to mutate DOM.</p>
+    <button id="btn-add">Add element</button>
+    <button id="btn-clear">Clear</button>
+    <div id="dom-area" class="log"></div>
+  </div>
+
+  <div class="card">
+    <h3>Fetch & Async (GitHub Zen)</h3>
+    <button id="btn-fetch">Fetch Zen</button>
+    <pre id="fetch-result">Result will appear here</pre>
+  </div>
+
+  <div class="card">
+    <h3>Web Worker (computational task)</h3>
+    <button id="btn-worker">Start Worker (prime check)</button>
+    <div id="worker-log" class="log"></div>
+  </div>
+
+  <div class="card">
+    <h3>IndexedDB (notes)</h3>
+    <input id="note-input" type="text" placeholder="Write a short note and press Enter" />
+    <div id="notes" class="log"></div>
+  </div>
+
+  <div class="card">
+    <h3>Canvas Drawing</h3>
+    <canvas id="myCanvas" width="600" height="240"></canvas>
+    <button id="btn-draw">Draw Random</button>
+  </div>
+
+  <div class="card">
+    <h3>WebAudio (tone)</h3>
+    <button id="btn-tone">Play tone</button>
+  </div>
+
+  <div class="card">
+    <h3>WebCrypto</h3>
+    <button id="btn-crypto">Generate Key & Sign</button>
+    <pre id="crypto-out"></pre>
+  </div>
+
+  <div class="card">
+    <h3>Geolocation & Notifications</h3>
+    <button id="btn-geo">Get Location</button>
+    <button id="btn-notify">Notify</button>
+    <div id="geo-out" class="log"></div>
+  </div>
+
+  <div class="card">
+    <h3>WebSocket Echo</h3>
+    <button id="btn-ws">Connect</button>
+    <input id="ws-msg" type="text" placeholder="Message to send" />
+    <div id="ws-log" class="log"></div>
+  </div>
+
+  <div class="card">
+    <h3>Service Worker (register)</h3>
+    <button id="btn-sw">Register Service Worker</button>
+    <div id="sw-out" class="log"></div>
+  </div>
+
+  <div class="card">
+    <h3>Misc JS features</h3>
+    <button id="btn-proxy">Demo Proxy</button>
+    <pre id="misc-out"></pre>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
